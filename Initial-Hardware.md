@@ -5,9 +5,9 @@
 1x [STM32WLE5 LORA Dev board (low energy)](https://www.seeedstudio.com/Wio-E5-LE-mini-Dev-Board-STM32WLE5JC-p-5764.html)  
 1x [STM32WLE5 LORA Dev board](https://www.seeedstudio.com/LoRa-E5-mini-STM32WLE5JC-p-4869.html)  
 
-<details>
+<h3><details>
+<summary>Product Images</summary>
 
-<summary><h1>Product Images</h1></summary>
 
 <img width="975" height="652" alt="image" src="https://github.com/user-attachments/assets/c62977a6-1f89-4744-9be3-a9502eaf5749" />
 
@@ -21,4 +21,4 @@
 
 
 <img width="1337" height="424" alt="image" src="https://github.com/user-attachments/assets/897301f9-0aeb-420d-808f-7bc11fd6de8a" />
-</details>
+</details></h3>
