@@ -3,7 +3,7 @@
 
 ## Software  
 │  
-└ [OTA Updates](https://github.com/coffee-and-telesense/forest-sensor-work/wiki/OTA-Updates)
+└ [OTA Updates](https://github.com/coffee-and-telesense/forest-sensor-work/wiki/OTA-Updates) [TODO]  
 
 
 ## Hardware  
@@ -12,4 +12,4 @@
 │  
 └ [Initial testing Hardware](https://github.com/coffee-and-telesense/forest-sensor-work/wiki/Initial-Hardware)  
 │  
-└ [Antenna Design](https://github.com/coffee-and-telesense/forest-sensor-work/wiki/Antenna-Design)  
+└ [Antenna Design](https://github.com/coffee-and-telesense/forest-sensor-work/wiki/Antenna-Design) [TODO]  
