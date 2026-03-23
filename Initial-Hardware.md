@@ -1,9 +1,12 @@
-Initial hardware
-1x (8 pack) [D Cell NiMH](https://www.amazon.com/EBL-10000mAh-Rechargeable-Batteries-Included/dp/B0148675ZO)
-2x [Solar pannel](https://www.amazon.com/ZOUPW-Efficiency-Monocrystalline-Waterproof-Off-Grid/dp/B0DNM3LLYH)
-1x [STM32WLE5 LORA Dev board (low energy)](https://www.seeedstudio.com/Wio-E5-LE-mini-Dev-Board-STM32WLE5JC-p-5764.html)
-1x [STM32WLE5 LORA Dev board](https://www.seeedstudio.com/LoRa-E5-mini-STM32WLE5JC-p-4869.html)
+Initial hardware  
+1x (8 pack) [D Cell NiMH](https://www.amazon.com/EBL-10000mAh-Rechargeable-Batteries-Included/dp/B0148675ZO)  
+2x [Solar pannel](https://www.amazon.com/ZOUPW-Efficiency-Monocrystalline-Waterproof-Off-Grid/dp/B0DNM3LLYH)  
+1x [STM32WLE5 LORA Dev board (low energy)](https://www.seeedstudio.com/Wio-E5-LE-mini-Dev-Board-STM32WLE5JC-p-5764.html)  
+1x [STM32WLE5 LORA Dev board](https://www.seeedstudio.com/LoRa-E5-mini-STM32WLE5JC-p-4869.html)  
 
+<details>
+
+<summary>Product Images</summary>
 
 <img width="975" height="652" alt="image" src="https://github.com/user-attachments/assets/c62977a6-1f89-4744-9be3-a9502eaf5749" />
 
@@ -17,4 +20,4 @@ Initial hardware
 
 
 <img width="1337" height="424" alt="image" src="https://github.com/user-attachments/assets/897301f9-0aeb-420d-808f-7bc11fd6de8a" />
-
+</details>
