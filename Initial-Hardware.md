@@ -1,4 +1,5 @@
-Initial hardware  
+## Initial testing hardware  
+
 1x (8 pack) [D Cell NiMH](https://www.amazon.com/EBL-10000mAh-Rechargeable-Batteries-Included/dp/B0148675ZO)  
 2x [Solar pannel](https://www.amazon.com/ZOUPW-Efficiency-Monocrystalline-Waterproof-Off-Grid/dp/B0DNM3LLYH)  
 1x [STM32WLE5 LORA Dev board (low energy)](https://www.seeedstudio.com/Wio-E5-LE-mini-Dev-Board-STM32WLE5JC-p-5764.html)  
@@ -6,7 +7,7 @@ Initial hardware
 
 <details>
 
-<summary>Product Images</summary>
+<summary><h1>Product Images</h1></summary>
 
 <img width="975" height="652" alt="image" src="https://github.com/user-attachments/assets/c62977a6-1f89-4744-9be3-a9502eaf5749" />
 
