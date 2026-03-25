@@ -14,4 +14,4 @@
 │  
 └ [Antenna Design](https://github.com/coffee-and-telesense/forest-sensor-work/wiki/Antenna-Design) [TODO]  
 │  
-└ https://github.com/coffee-and-telesense/forest-sensor-work/wiki/I2C-Sensors
+└ [I2C Sensors](https://github.com/coffee-and-telesense/forest-sensor-work/wiki/I2C-Sensors)
