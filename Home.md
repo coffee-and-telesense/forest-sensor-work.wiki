@@ -13,3 +13,5 @@
 └ [Initial testing Hardware](https://github.com/coffee-and-telesense/forest-sensor-work/wiki/Initial-Hardware)  
 │  
 └ [Antenna Design](https://github.com/coffee-and-telesense/forest-sensor-work/wiki/Antenna-Design) [TODO]  
+│  
+└ https://github.com/coffee-and-telesense/forest-sensor-work/wiki/I2C-Sensors
