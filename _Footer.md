@@ -1,1 +1,1 @@
-[Initial setup](github.com/tmpk13/buck-converter-mppt-nimh)
+[Initial test circuit](github.com/tmpk13/buck-converter-mppt-nimh)
