@@ -1,0 +1,2 @@
+- Since we have a tree right behind the antenna would it be better to do very directional antennas? 
+- If so what types of antennas? High dBi? Patch antennas?
